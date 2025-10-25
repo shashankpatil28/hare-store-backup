@@ -1,0 +1,98 @@
+name: hare_store
+description: A new Flutter Fox store.
+
+# The following line prevents the package from being accidentally published to
+# pub.dev using `pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+version: 1.0.2+2
+# Used Flutter version: 3.7.+
+environment:
+  sdk: ">=2.19.0 <3.3.8"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: any
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: any
+  package_info_plus: any
+  rxdart: any
+  url_launcher: any
+  path_provider: any
+  shared_preferences: any
+  pin_code_fields: any
+  dio: ^4.0.6
+  flutter_html: any
+  timezone: any
+  flutter_timezone: any
+#  pretty_dio_logger: any
+  flutter_pretty_dio_logger: any
+  connectivity: any
+  font_awesome_flutter: any
+  webview_flutter: any
+  webview_flutter_android: any
+  sticky_headers: any
+  flutter_rating_bar: any
+  image_cropper: any
+  image_picker: any
+  shimmer: any
+  firebase_core: any
+  firebase_messaging: any
+  flutter_local_notifications: ^16.3.2
+  firebase_database: any
+#  audioplayers: ^0.20.1
+  just_audio: any
+  google_fonts: any
+  infinite_scroll_pagination: any
+  photo_view: any
+  translator: any
+  flutter_svg: any
+  validators: any
+  firebase_crashlytics: any
+  permission_handler: any
+  device_apps: any
+  flutter_image_compress: any
+  json_annotation: any
+  firebase_auth: any
+  async: any
+  collection: any
+  googleapis_auth: any
+  sunmi_printer_plus: any
+  audioplayers: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  build_runner: any
+  json_serializable: any
+  flutter_lints: ^2.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/svgs/
+    - assets/gifs/
+    - assets/flags/
+    - assets/json/
+
+  fonts:
+    - family: CustomIcons
+      fonts:
+        - asset: assets/fonts/CustomIcons.ttf
